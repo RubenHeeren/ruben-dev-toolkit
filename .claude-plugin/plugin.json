@@ -1,0 +1,6 @@
+{
+  "name": "ruben-dev-toolkit",
+  "description": "Skills to plan, triage, build, review and test tickets in any issue tracker.",
+  "author": { "name": "Ruben Heeren", "url": "https://snugstudio.dev" },
+  "license": "MIT"
+}

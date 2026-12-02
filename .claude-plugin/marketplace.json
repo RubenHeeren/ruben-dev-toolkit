@@ -1,0 +1,11 @@
+{
+  "name": "ruben-dev-toolkit",
+  "owner": { "name": "Ruben Heeren", "url": "https://snugstudio.dev" },
+  "plugins": [
+    {
+      "name": "ruben-dev-toolkit",
+      "source": "./",
+      "description": "Skills to plan, triage, build, review and test tickets in any issue tracker."
+    }
+  ]
+}
