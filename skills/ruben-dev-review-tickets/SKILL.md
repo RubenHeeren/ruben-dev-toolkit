@@ -47,6 +47,14 @@ In review candidates and the pull requests that ask for the user's review, and a
 
 ## Post
 
-Show the exact comments, each with its file and line, and ask once which to post. After the OK, post
-only those, as plain comments. Follow "Confirmation" in `issue-tracker.md` for any change to the
-ticket.
+Draft two kinds of comment:
+
+- **One review comment on the ticket**, always. It holds the verdict with a link to the pull
+  request, and a table with one row per criterion and per point from the developer's comments.
+  It also names changes nobody asked for, the build status and what you did not check. It ends
+  with a short note for the tester that lists the open points.
+- **Comments on the pull request**, each with its file and line, only for findings that must
+  change the code.
+
+Show the exact text of each and ask once which to post. After the OK, post only those, as plain
+comments. Follow "Confirmation" in `issue-tracker.md` for any change to the ticket.
