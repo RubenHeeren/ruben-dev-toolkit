@@ -37,3 +37,4 @@ come first when they say something else.
 31. **Submit stays enabled when input is invalid.** Pressing it shows what is wrong. A failed submit keeps everything the person filled in. Submit may be disabled while nothing has changed (Carta, Indiana University).
 32. **Four or fewer options all show at once.** Use radios or a segmented control instead of a dropdown. Short options suit a segmented control, and options that need a sentence suit radios.
 33. **A form ends with one main action.** Cancel is a quiet text button next to it. There is no Clear or Reset button, because it wipes work by accident (NN/g).
+34. **A delete button is red, a row's remove icon is not.** A delete button with a label shows its text in the error colour, with no fill. The confirm button of a delete that cannot be undone is filled in the error colour. A remove icon that repeats on every row stays neutral, so red still stands out (Apple HIG destructive role, Primer, GitLab Pajamas).
